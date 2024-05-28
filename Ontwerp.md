@@ -1,3 +1,5 @@
+# Ons ontwerp
+![MacBook Air - 13](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/07952979-e295-43c4-ab4e-88c55b5d91b1)
 
 
 1. **Central Node Representation**:
