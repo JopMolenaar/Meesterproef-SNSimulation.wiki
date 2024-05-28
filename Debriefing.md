@@ -34,3 +34,6 @@ Tijdens de eerste week van de meesterproef vindt een briefing plaats met de opdr
 
 ## Conclusie
 Dit project richt zich op de ontwikkeling van een front-end voor een interactieve simulator die de verspreiding van nepnieuws in sociale netwerken visualiseert. Het is een initiatief van het lectoraat Responsible IT, dat praktijkgericht onderzoek doet naar verantwoorde digitale technologieën. Door middel van een gestructureerde aanpak en wekelijkse demonstraties wordt ernaar gestreefd om een bruikbaar en inzichtelijk product te ontwikkelen dat bijdraagt aan het begrip van de dynamieken van sociale netwerken en de rol van AI in de verspreiding van informatie.
+
+
+![python versie](./images/pythonversie.png)
