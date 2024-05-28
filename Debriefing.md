@@ -1,14 +1,14 @@
 # Debrief: Ontwikkeling van een Front-End voor een Interactieve Social Media Simulator
 
-## Beschrijving van het Project
+## 🤔 Beschrijving van het Project 
 
 Dit project gaat over de ontwikkeling van een nieuwe front-end voor een interactieve social network simulator. Deze simulator stelt gebruikers in staat om verschillende parameters van een sociaal netwerk en nieuwsberichten in te stellen. Gebruikers kunnen kenmerken van gebruikers, vrienden, het aantal gebruikers en sociale netwerkinstellingen configureren. De simulator visualiseert hoe de specifieke inhoud van nieuwsberichten, likes en shares de verspreiding van nepnieuws beïnvloedt.
 
-### Het doel
+### 🎯 Het doel
 
 Het doel van de simulator is om aan te tonen hoe een sociaal netwerk in elkaar zit, hoe het algoritme ervoor zorgt dat je niet alle kanten van een onderwerp ziet en hoe je uit zo'n bubbel kan komen. 
 
-### Hoe werkt het 
+### ⚙️ Hoe werkt het 
 
 De gebruiker moet het netwerk kunnen opzetten door mensen aan te kunnen maken en karakter eigenschappen te kunenn geven zoals [introvert, extravert, goedgelovig, sociaal, asociaal.] Daarna zou de gebruiker via onze gebouwde interface het netwerk kunnen beinvloeden, en delen daarvan kunnen simuleren door op een knop "step" te drukken. Door later weer eigenschappen te kunne veranderen nadat de bubbels zijn ontstaan, zou je kunnen demonstreren hoe je uit zo'n bubbel zou kunnen komen.
 
@@ -20,7 +20,7 @@ Hoe meer content een persoon krijgt van iemand en die content leuk vind, hoe sne
 
 Er bestaat een kans dat iemand een post ziet en vrienden maakt door een kans berekening die gebaseerd is op zijn of haar gedrags kenmerken.
 
-### User stories
+### 📖 User stories
 
 De opdracht bestaat uit drie user stories. Dit zijn:
 
@@ -35,17 +35,17 @@ Planning
 
 User story 1 heeft hierin de hoogste prioriteit en daarna kunnen we door naar US 2 en 3. Het belangrijkste is dat we iets maken waar Responsible IT later verder op kan werken. 
 
-### De opdrachtgever
+### 👤 De opdrachtgever
 
 Het lectoraat Responsible IT van de Hogeschool van Amsterdam is de opdrachtgever voor dit project. Responsible IT richt zich op het onderzoeken van digitale technologieën die bijdragen aan het welzijn van mens, maatschappij en planeet. Dit doen ze door middel van praktijkgericht onderzoek en het ontwikkelen en testen van experimentele software tools en prototypes.
 
 De product owner is Yuri Westplat. Rick van kersbergen en Tabish Nanhekhan werken als programmeurs aan dit project.
 
-### De doelgroep
+### 👥 De doelgroep
 
 De doelgroep zijn in eerste instantie studenten van de Minor desinformatie en misinformatie. Daarna zou het ook gebruikt kunnen worden voor andere studenten en kinderen. 
 
-## Wat is er al
+## 🧩 Wat is er al
 
 Responsible IT heeft al meerdere versies van deze social network simulator gemaakt. Een daarvan die best goed werkt is in python gemaakt en ziet er zo uit.
 
