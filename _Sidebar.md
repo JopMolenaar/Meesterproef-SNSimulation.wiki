@@ -1,5 +1,5 @@
 ## Design rationale 
 * [Debrief](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Debriefing)
 * [Probleem definitie](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Probleemdefinitie)
-* [Oplossing en code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
 * [Ontwerp](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Ontwerp)
+* [Oplossing en code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
