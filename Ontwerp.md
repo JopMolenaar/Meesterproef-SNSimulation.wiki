@@ -1,29 +1,28 @@
-# Ons ontwerp
+# Our Design
 ![MacBook Air - 13](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/07952979-e295-43c4-ab4e-88c55b5d91b1)
 
-
 1. **Central Node Representation**:
-   - Node, weergegeven met een grotere profielfoto en een gloeiende blauwe omlijning, geeft de primaire gebruiker aan. Deze ontwerpkeuze benadrukt effectief het belang en de centrale rol van de gebruiker binnen het netwerk.
+   - The node, depicted with a larger profile picture and a glowing blue outline, represents the primary user. This design choice effectively highlights the importance and central role of the user within the network.
 
-2. **Verbindingslijnen (Connection Lines)**:
-   - Lijnen die vanuit de centrale knoop naar andere knopen lopen, vertegenwoordigen de verbindingen of relaties tussen de gebruikers. De eenvoud en rechtlijnigheid van deze lijnen maken het gemakkelijk om het netwerk visueel te volgen en te begrijpen.
+2. **Connection Lines**:
+   - Lines extending from the central node to other nodes represent the connections or relationships between users. The simplicity and directness of these lines make it easy to visually follow and understand the network.
 
-3. **Grootte van de Nodes en Profielfoto's (Node Size and Profile Pictures)**:
-   - Het gebruik van profielfoto's binnen de knopen helpt bij snelle identificatie van individuen. De centrale knoop is de grootste, wat de primaire status aangeeft, terwijl de verbonden knopen kleiner zijn om de visuele hiërarchie te behouden.
+3. **Node Size and Profile Pictures**:
+   - Using profile pictures within the nodes helps with quick identification of individuals. The central node is the largest, indicating its primary status, while the connected nodes are smaller to maintain visual hierarchy.
 
-4. **Zijpaneel (Mobiele Interface) (Side Panel - Mobile Interface)**:
-   - Het zijpaneel (weergegeven als een mobiele interface) biedt extra informatie over de centrale gebruiker, zoals hun volledige naam, het aantal vrienden en populariteit. Deze dubbele paneelopzet stelt gebruikers in staat om zowel het netwerk als gedetailleerde informatie tegelijkertijd te zien.
+4. **Side Panel (Mobile Interface)**:
+   - The side panel, shown as a mobile interface, provides additional information about the central user, such as their full name, number of friends, and popularity. This dual-panel setup allows users to see both the network and detailed information simultaneously.
 
-5. **Gebruikersinteractieve Knoppen (User Interaction Buttons)**:
-   - Knoppen zoals "Unfriend" en "Block" naast elke vriend in de mobiele interface bieden duidelijke en directe acties. Deze knoppen zijn in rood gekleurd om op te vallen en hun belang te benadrukken, met nadruk op mogelijke gevolgen.
+5. **User Interaction Buttons**:
+   - Buttons like "Unfriend" and "Block" next to each friend in the mobile interface offer clear and direct actions. These buttons are colored red to stand out and emphasize their importance, highlighting potential consequences.
 
-6. **Navigatie- en Tools-menu (Navigation and Tools Menu)**:
-   - De bovenste balk bevat verschillende tools en acties, zoals "Add people", "Add posts" en "Calculate closeness centrality". Deze opties zijn prominent weergegeven en gemakkelijk toegankelijk, waardoor gebruikers eenvoudig met het netwerk kunnen omgaan.
+6. **Navigation and Tools Menu**:
+   - The top bar contains various tools and actions, such as "Add people," "Add posts," and "Calculate closeness centrality." These options are prominently displayed and easily accessible, enabling users to interact with the network effortlessly.
 
-7. **Simulatiecontroles (Simulation Controls)**:
-   - De "Simulate" sectie met "Step" en "Reset" knoppen suggereert dat gebruikers simulaties kunnen uitvoeren of stappen kunnen doorlopen binnen de netwerkanalyse. Dit interactieve element verbetert waarschijnlijk de gebruikerservaring door dynamische interactie met de data mogelijk te maken.
+7. **Simulation Controls**:
+   - The "Simulate" section with "Step" and "Reset" buttons suggests that users can run simulations or step through the network analysis. This interactive element likely enhances the user experience by allowing dynamic interaction with the data.
 
-8. **Branding en Identiteit van de Onderzoeksgroep (Branding and Research Group Identity)**:
-   - Het logo en de naam "Responsible IT Research Group" in de linkerbovenhoek vestigen de branding en autoriteit van de interface. Deze ontwerpkeuze wekt vertrouwen en geeft context over de bron van de tool.
+8. **Branding and Research Group Identity**:
+   - The logo and the name "Responsible IT Research Group" in the top left corner establish the branding and authority of the interface. This design choice instills trust and provides context about the source of the tool.
 
-Deze ontwerpkeuzes zijn gezamenlijk gericht op het creëren van een intuïtieve, visueel aantrekkelijke en functionele interface die eenvoudige navigatie, begrip en interactie met sociale netwerkdata mogelijk maakt. De combinatie van visuele elementen en interactieve functies lijkt zorgvuldig uitgebalanceerd om de gebruikerservaring te verbeteren en duidelijke inzichten te bieden.
+These design choices are collectively aimed at creating an intuitive, visually appealing, and functional interface that enables easy navigation, understanding, and interaction with social network data. The combination of visual elements and interactive features appears to be carefully balanced to enhance the user experience and provide clear insights.
