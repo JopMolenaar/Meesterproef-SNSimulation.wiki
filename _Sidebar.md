@@ -3,3 +3,5 @@
 * [Probleem definitie](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Probleemdefinitie)
 * [Ontwerp](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Ontwerp)
 * [Oplossing en code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
+    * [Phone](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/phone)
+
