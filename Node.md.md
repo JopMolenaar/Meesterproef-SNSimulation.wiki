@@ -4,8 +4,22 @@
 
 ## Methods
 
-- `draw`: This method is used to draw the node on the canvas. It includes logic for rendering the node's appearance based on its properties, such as position and status.
-- `switch`: This method toggles the state of the node. It is used to change the node's state between active and inactive or other possible states.
-- `linkHandler`: This method handles the linking of this node to other nodes. It includes logic for managing connections and ensuring the integrity of the network.
-- `friendsHandler`: This method manages the friends or connections of this node. It can add or remove connections and update the node's state accordingly.
-- `itemHandler`: This method deals with items associated with the node. It includes logic for adding, removing, or interacting with items that belong to the node.
+- `draw(context)`: Draws the node on the canvas.
+  - **Parameters:**
+    - `context` (CanvasRenderingContext2D): The drawing context of the canvas.
+
+- `switch(state)`: Toggles the state of the node.
+  - **Parameters:**
+    - `state` (string): The new state to switch to.
+
+- `linkHandler(node)`: Handles linking to another node.
+  - **Parameters:**
+    - `node` (Node): The node to link to.
+
+- `friendsHandler(friendNode)`: Manages the friends of this node.
+  - **Parameters:**
+    - `friendNode` (Node): The friend node to add or remove.
+
+- `itemHandler(item)`: Deals with items associated with the node.
+  - **Parameters:**
+    - `item` (Object): The item to handle.
