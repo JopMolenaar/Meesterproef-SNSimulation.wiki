@@ -4,11 +4,43 @@
 
 ## Methods
 
-- `fetchUserData`: This method fetches user data from an external source. It makes an API call or retrieves data from a local storage, then processes the data for use within the application.
-- `get`: This method retrieves a specific piece of user data based on a key or identifier. It is used to access individual data points from the user data set.
-- `getPosts`: This method fetches the posts associated with the user. It retrieves and processes the user's posts, which may involve filtering and organizing the data.
-- `fetchPostData`: This method retrieves detailed information about a specific post. It makes an API call or accesses a data store to get the post's data.
-- `fetchRealPostData`: This method fetches real-time data about posts. It may involve making real-time API calls to get the latest post information.
-- `xmlToJson`: This method converts XML data to JSON format. It takes XML input and processes it to produce a JSON object.
-- `filter`: This method filters the user data based on specific criteria. It takes a condition or set of conditions and returns data that matches the criteria.
-- `reduce`: This method reduces the user data to a single value or summary. It applies a reduction function to aggregate data points into a single result.
+- `fetchUserData(url)`: Fetches user data from an external source.
+  - **Parameters:**
+    - `url` (string): The URL to fetch user data from.
+  - **Returns:** Promise<Object> - The fetched user data.
+
+- `get(key)`: Retrieves a specific piece of user data.
+  - **Parameters:**
+    - `key` (string): The key of the data to retrieve.
+  - **Returns:** any - The value associated with the key.
+
+- `getPosts(userId)`: Fetches the posts associated with the user.
+  - **Parameters:**
+    - `userId` (string): The ID of the user.
+  - **Returns:** Promise<Array> - The list of posts.
+
+- `fetchPostData(postId)`: Retrieves detailed information about a specific post.
+  - **Parameters:**
+    - `postId` (string): The ID of the post.
+  - **Returns:** Promise<Object> - The post data.
+
+- `fetchRealPostData(postId)`: Fetches real-time data about a specific post.
+  - **Parameters:**
+    - `postId` (string): The ID of the post.
+  - **Returns:** Promise<Object> - The real-time post data.
+
+- `xmlToJson(xml)`: Converts XML data to JSON format.
+  - **Parameters:**
+    - `xml` (string): The XML data to convert.
+  - **Returns:** Object - The converted JSON object.
+
+- `filter(criteria)`: Filters the user data based on specific criteria.
+  - **Parameters:**
+    - `criteria` (Object): The criteria to filter data.
+  - **Returns:** Array - The filtered data.
+
+- `reduce(callback, initialValue)`: Reduces the user data to a single value.
+  - **Parameters:**
+    - `callback` (Function): The reduction function.
+    - `initialValue` (any): The initial value for the reduction.
+  - **Returns:** any - The reduced value.
