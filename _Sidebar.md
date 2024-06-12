@@ -14,6 +14,6 @@
 - [Cursor](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Cursor.md)
 - [userData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/userData.md)
 - [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/WebData.md)
-- [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/App.md)
+- [App](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/App.md)
 
 
