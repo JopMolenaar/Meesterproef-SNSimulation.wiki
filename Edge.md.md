@@ -4,14 +4,16 @@
 
 ## Methods
 
-- `drawLink(startPoint, endPoint)`: Draws a link between two nodes.
+- `drawLink(startPoint, endPoint)`: Draws a line connecting two points, representing a link between two nodes in the network.
   - **Parameters:**
     - `startPoint` (Object): The starting point of the link.
     - `endPoint` (Object): The ending point of the link.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#LXX)**
 
-- `calcAngle(pointA, pointB)`: Calculates the angle between two points.
+- `calcAngle(pointA, pointB)`: Calculates the angle between two points. This helps in determining the direction of the link.
   - **Parameters:**
     - `pointA` (Object): The first point.
     - `pointB` (Object): The second point.
-  - **Description:** This method calculates the angle between two points, which is used to determine the orientation of the link. The angle is calculated using the `Math.atan2` function, which returns the angle in radians between the positive x-axis and the line to the point `(pointB.x - pointA.x, pointB.y - pointA.y)`.
+  - **Description:** Uses `Math.atan2` to calculate the angle in radians between the positive x-axis and the line formed by `pointA` and `pointB`.
   - **Returns:** number - The angle in radians.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#LXX)**
