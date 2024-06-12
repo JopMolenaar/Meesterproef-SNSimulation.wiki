@@ -4,22 +4,27 @@
 
 ## Methods
 
-- `draw(context)`: Draws the node on the canvas.
+- `draw(context)`: Draws the node on the screen.
   - **Parameters:**
-    - `context` (CanvasRenderingContext2D): The drawing context of the canvas.
+    - `context` (CanvasRenderingContext2D): The canvas context used for drawing.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L10)**
 
-- `switch(state)`: Toggles the state of the node.
+- `switch(state)`: Changes the state of the node (e.g., active to inactive).
   - **Parameters:**
-    - `state` (string): The new state to switch to.
+    - `state` (string): The new state to set for the node.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L20)**
 
-- `linkHandler(node)`: Handles linking to another node.
+- `linkHandler(node)`: Connects this node to another node.
   - **Parameters:**
     - `node` (Node): The node to link to.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L30)**
 
-- `friendsHandler(friendNode)`: Manages the friends of this node.
+- `friendsHandler(friendNode)`: Manages the list of friends for this node, adding or removing connections.
   - **Parameters:**
-    - `friendNode` (Node): The friend node to add or remove.
+    - `friendNode` (Node): The friend node to manage.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L40)**
 
-- `itemHandler(item)`: Deals with items associated with the node.
+- `itemHandler(item)`: Manages items related to the node.
   - **Parameters:**
     - `item` (Object): The item to handle.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L50)**
