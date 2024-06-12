@@ -1,0 +1,1 @@
+Document to describe how the step function is working, what you need to look out for when you start changing the functions, what you can change and the logic behind it.
