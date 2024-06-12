@@ -10,10 +10,10 @@
     - `endPoint` (Object): The ending point of the link.
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L10)**
 
-```javascript
-drawLink(startPoint, endPoint) {
-    context.beginPath();
-    context.moveTo(startPoint.x, startPoint.y);
-    context.lineTo(endPoint.x, endPoint.y);
-    context.stroke();
-}
+- `calcAngle(pointA, pointB)`: Calculates the angle between two points. This helps in determining the direction of the link.
+  - **Parameters:**
+    - `pointA` (Object): The first point.
+    - `pointB` (Object): The second point.
+  - **Description:** Uses `Math.atan2` to calculate the angle in radians between the positive x-axis and the line formed by `pointA` and `pointB`.
+  - **Returns:** number - The angle in radians.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L20)**
