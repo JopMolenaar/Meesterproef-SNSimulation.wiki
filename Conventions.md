@@ -1,0 +1,1 @@
+A page to write down the code conventions that we used. Not like: we used "" instead of ''. But more like what kind of data we store in the map etc (maybe combine with the overview of waht we give functions, which data is stored where and how the object oriented overview is looking.)
