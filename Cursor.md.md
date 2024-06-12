@@ -4,4 +4,7 @@
 
 ## Methods
 
-- `switch`: This method toggles the cursor state. It is used to change the appearance or behavior of the cursor based on user interactions or other conditions.
+- `switch(type)`: Toggles the cursor type.
+  - **Parameters:**
+    - `type` (string): The new cursor type.
+  - **Returns:** void
