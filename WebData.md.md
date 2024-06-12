@@ -4,6 +4,13 @@
 
 ## Methods
 
-- `updateBatteryStatus`: This method updates the battery status information for the application. It retrieves the current battery status and updates the UI or internal state accordingly.
-- `getBatteryStatus`: This method retrieves the current battery status. It may involve accessing system APIs or browser features to get the battery information.
-- `updateTime`: This method updates the time information displayed in the application. It ensures that the time is accurate and updates it at regular intervals.
+- `updateBatteryStatus(status)`: Updates the battery status.
+  - **Parameters:**
+    - `status` (Object): The battery status information.
+
+- `getBatteryStatus()`: Retrieves the current battery status.
+  - **Parameters:** None
+  - **Returns:** Promise<Object> - The current battery status.
+
+- `updateTime()`: Updates the time information displayed.
+  - **Parameters:** None
