@@ -1,5 +1,3 @@
-# 📂 FileHandler
-
 **File:** `Meesterproef-SNSimulation/js/FileHandler.js`
 
 ## Methods
