@@ -8,7 +8,7 @@
     * [App](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/App.md)
     * [Simulation](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Simulation)
     * [Phone](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/phone)
-    * [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Node.md)
+    * [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%94%B5-Node)
     * [Edge](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Edge.md)
     * [Cursor](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Cursor.md)
     * [userData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/userData.md)
