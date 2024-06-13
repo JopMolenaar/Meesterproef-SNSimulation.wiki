@@ -13,7 +13,7 @@
     * [Cursor](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Cursor.md)
     * [userData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/userData.md)
     * [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/WebData.md)
-    * [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Import-&-Export)
+    * [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%82-Import-&-Export-(FileHandler))
 * ## 💁 [Aanbevelingen](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Aanbevelingen)
 
 
