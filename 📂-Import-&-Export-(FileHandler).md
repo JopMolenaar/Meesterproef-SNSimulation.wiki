@@ -11,7 +11,7 @@
 
     Because there is no way to export a file with JavaScript, the function creates an ```a``` element with the JSON file as blob in the ```href``` and a ```download``` attribute with the filename. After which, it programmatically clicks the link to download the file and then removes the link.
 
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L25)**
+    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L28)**
 
 - `import(nodes, links)`: Imports network nodes and links from a JSON file. Prompts the user to select a file and updates the nodes and links based on the file content.
   - **Parameters:**
@@ -29,5 +29,5 @@
     - `map` (Map): The map to convert to an array.
   - **Returns:** Array - The array representation of the map.
 
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L7)**
+    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L9)**
 
