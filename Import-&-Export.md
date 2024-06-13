@@ -4,12 +4,6 @@
 
 ## Methods
 
-- `mapToArray(map)`: Converts a map to an array of objects. Each object represents an item from the map, including nested maps and ignoring HTML elements.
-  - **Parameters:**
-    - `map` (Map): The map to convert to an array.
-  - **Returns:** Array - The array representation of the map.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L7)**
-
 - `export(nodes)`: Exports the network nodes to a JSON file. Prompts the user for a filename and creates a downloadable file with the network setup.
   - **Parameters:**
     - `nodes` (Map): The map of nodes to export.
@@ -21,3 +15,10 @@
     - `links` (Map): The map of links to update with imported data.
   - **Returns:** Promise - Resolves when the import is complete.
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L50)**
+
+- `mapToArray(map)`: Converts a map to an array of objects. Each object represents an item from the map, including nested maps and ignoring HTML elements.
+  - **Parameters:**
+    - `map` (Map): The map to convert to an array.
+  - **Returns:** Array - The array representation of the map.
+[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/FileHandler.js#L7)**
+
