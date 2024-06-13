@@ -7,13 +7,13 @@
     * [API](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/API)
     * [App](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/App.md)
     * [Simulation](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Simulation)
-    * [Phone](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/phone)
-    * [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%94%B5-Node)
-    * [Edge](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%E3%80%B0%EF%B8%8F-Edge)
+    * 📱 [Phone](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/phone)
+    * 🔵 [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%94%B5-Node)
+    * 〰️ [Edge](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%E3%80%B0%EF%B8%8F-Edge)
     * [Cursor](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Cursor.md)
     * [userData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/userData.md)
     * [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/WebData.md)
-    * [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%82-Import-&-Export-(FileHandler))
+    * 📂 [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%82-Import-&-Export-(FileHandler))
 * ## 💁 [Aanbevelingen](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Aanbevelingen)
 
 
