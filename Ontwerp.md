@@ -1,6 +1,8 @@
 # Our Design
 
-<img width="798" alt="image" src="https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/0098bfcb-03ac-4a96-a496-98f60dca2a43">
+<img width="1200" alt="image" src="https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/0098bfcb-03ac-4a96-a496-98f60dca2a43">
+
+
 
 
 1. **Central Node Representation**:
