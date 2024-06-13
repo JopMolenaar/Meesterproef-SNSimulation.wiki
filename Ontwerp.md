@@ -1,5 +1,7 @@
 # Our Design
-![MacBook Air - 13](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/07952979-e295-43c4-ab4e-88c55b5d91b1)
+
+<img width="798" alt="image" src="https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/0098bfcb-03ac-4a96-a496-98f60dca2a43">
+
 
 1. **Central Node Representation**:
    - The node, depicted with a larger profile picture and a glowing blue outline, represents the primary user. This design choice effectively highlights the importance and central role of the user within the network.
