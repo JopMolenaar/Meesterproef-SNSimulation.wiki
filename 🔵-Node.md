@@ -1,5 +1,3 @@
-# Node
-
 **File:** `Meesterproef-SNSimulation/js/Node.js`
 
 ## Methods
