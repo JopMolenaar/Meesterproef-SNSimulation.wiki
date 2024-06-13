@@ -2,6 +2,6 @@
 * Code conventions
 
 ***
-Functies / Features
+## Classes & Functions
 * Wat is de features?
 * Waar staat de code?
