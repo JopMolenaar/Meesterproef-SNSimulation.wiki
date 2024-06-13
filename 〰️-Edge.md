@@ -1,5 +1,3 @@
-# Edge
-
 **File:** `Meesterproef-SNSimulation/js/Edge.js`
 
 ## Methods
