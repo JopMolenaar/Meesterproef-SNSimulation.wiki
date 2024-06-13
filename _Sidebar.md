@@ -7,6 +7,8 @@
     * [API](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/API)
     * [Phone](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/phone)
     * [Simulation](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Simulation)
+    * [Import / Export](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/import-export)
+
 
 
 - [Edge](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Edge.md)
