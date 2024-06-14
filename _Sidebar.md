@@ -12,7 +12,7 @@
     * 〰️ [Edge](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%E3%80%B0%EF%B8%8F-Edge)
     * [Cursor](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Cursor.md)
     * 💽 [userData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%92%BD-UserData)
-    * 📊 [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/WebData.md)
+    * 📊 [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%8A-WebData)
     * 📂 [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%82-Import-&-Export-(FileHandler))
     * [Onboarding](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Onboarding)
 * ## 💁 [Aanbevelingen](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Aanbevelingen)
