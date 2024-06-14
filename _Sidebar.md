@@ -1,8 +1,8 @@
-## Design rationale 
+## Design rational
 * ## 📄 [Debrief](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Debriefing)
-* ## ⚠️ [Probleem definitie](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Probleemdefinitie)
-* ## 🧑‍🎨 [Ontwerp](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Ontwerp)
-* ## 🧑‍💻 [Oplossing en code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
+* ## ⚠️ [Problem definition](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Probleemdefinitie)
+* ## 🧑‍🎨 [Design](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Ontwerp)
+* ## 🧑‍💻 [Solution & Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
     * [Conventions](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Conventions)
     * [API](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/API)
     * [App](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/App.md)
