@@ -5,7 +5,7 @@
 * ## 🧑‍💻 [Solution & Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
     * [Conventions](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Conventions)
     * [API](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/API)
-    * [App](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/App.md)
+    * [🎛️ App (main file)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%8E%9B%EF%B8%8F-App-(main-file))
     * [Simulation](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Simulation)
     * 📱 [Phone](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/phone)
     * 🔵 [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%94%B5-Node)
