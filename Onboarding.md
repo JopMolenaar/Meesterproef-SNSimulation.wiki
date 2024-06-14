@@ -1,3 +1,3 @@
 - screenshots
-- <dialog>
+- dialog
 - localstorage
