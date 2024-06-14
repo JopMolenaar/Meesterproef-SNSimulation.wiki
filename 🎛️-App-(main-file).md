@@ -1,5 +1,3 @@
-# App
-
 **File:** `Meesterproef-SNSimulation/js/app.js`
 
 ## Description
