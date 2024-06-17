@@ -4,7 +4,7 @@
 
 This file initializes and handles the main application logic for the network simulation, including event listeners, canvas resizing, and node management.
 
-## Methods
+## Functions
 
 - `resizeCanvas()`: Sets the canvas size to the window size.
   - **Parameters:** None
@@ -112,6 +112,13 @@ This file initializes and handles the main application logic for the network sim
   - **Parameters:**
     - `from` (Object): The starting point of the link.
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/app.js#L590)**
+
+- `frameLooper()`: Automatically plays simulation steps
+  -  **Explanation:**
+  
+     The function calls its self to request the next frame/step. The timeout prevents this from happening too quickly.
+  
+  -  **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/app.js#L800)**
 
 ## Event Listeners
 
