@@ -3,7 +3,6 @@
 * ## ⚠️ [Problem definition](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Probleemdefinitie)
 * ## 🧑‍🎨 [Design](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Design)
 * ## 🧑‍💻 [Solution & Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
-    * [Conventions](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Conventions)
     * 🎛️ [App (main file)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%8E%9B%EF%B8%8F-App-(main-file))
     * 🤖 [Simulation](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%A4%96-Simulation)
     * 🔵 [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%94%B5-Node)
