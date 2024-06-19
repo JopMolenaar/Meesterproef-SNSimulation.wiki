@@ -11,12 +11,11 @@ The `Person` class represents a person node in the network. It extends the `Node
 The function of these variables is to change the behavior of the persons (nodes).
 ```js
     acceptanceDisctance = 300; //The distance in px to decide if the person likes or dislikes a post. The bigger it is, the more post get liked
-    defaultScore = 1; // Needs to be 1
     stepDistance = 5; // The factor decide the distance that a node travels in a step 
     addInfoLinkThreshold = 3; // The score that is required for an friendLink to become an infoLink
     removeFriendLinkThreshold = -2; // The score that is required to break the friendship between friends
     removeInfoLinkThreshold = -5; // The score that is required to break the infoLink between friends
-    defaultRelationshipScore = 1; // Default score
+    defaultRelationshipScore = 1; // Default score between friends
 ```
 
 ## Methods
