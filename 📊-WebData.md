@@ -54,3 +54,29 @@ updateBatteryStatus(battery) {
         batteryLevelDiv.style.backgroundColor = 'red';
     }
 }
+```
+
+# Update Time
+To update the time we used a web api which updates every minute. The time which is displayed on the phone is similar with the real timezone from Amsterdam.
+
+```js
+export default class WebData {
+    constructor() {
+        this.updateTime();
+    }
+
+updateTime() {
+        const updateTime = () => {
+            const now = new Date();
+            const hours = now.getHours().toString().padStart(2, '0');
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const timeString = `${hours}:${minutes}`;
+            document.getElementById('time').textContent = timeString;
+        }
+
+        // Initial call to set the time right away
+        updateTime();
+        // Update the time every minute
+        setInterval(updateTime, 60000);
+    }
+```
