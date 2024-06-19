@@ -31,7 +31,7 @@ In the graph, it is possible to select users, which highlights them. When a user
 The toolbar on the bottom contains all the tools to do actions in the network graph. We have separated these tools in to groups to make it easier to understand what tools do what and what they effect.
 
 - The **tools** are different cursors to do actions in the graph like selecting and adding specific nodes. We have made the actions a cursor because they happen on a specific point in the graph, that the user can easily specify by clicking on the graph.
-- The **automatic tools** are for automaticity adding a specified number of nodes to the graph. The number is specified in the input before the button, just like the flow of a normal web form.
+- The **automatic tools** are for automatically adding a specified number of nodes to the graph. The number is specified in the input before the button, just like the flow of a normal web form.
 - The **simulate** tools control the simulation by either doing a single step or automatically playing and pausing. The single step is for if you want to have ultimate control over the network, while just playing is for letting the simulation decide all the steps without user intervention.
 - The **file** tools are for importing and exporting a network. This is an easy we of sharing network and loading predefined network files.
 - Lastly, we've added a **help** button which re-opens the explanation dialog of the onboarding explained later in this document.
