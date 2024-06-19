@@ -1,7 +1,7 @@
 ## Design rational
 * ## 📄 [Debrief](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Debriefing)
 * ## ⚠️ [Problem definition](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Probleemdefinitie)
-* ## 🧑‍🎨 [Design](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Ontwerp)
+* ## 🧑‍🎨 [Design](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Design)
 * ## 🧑‍💻 [Solution & Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Oplossing-&-Code)
     * [Conventions](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Conventions)
     * 🎛️ [App (main file)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%8E%9B%EF%B8%8F-App-(main-file))
