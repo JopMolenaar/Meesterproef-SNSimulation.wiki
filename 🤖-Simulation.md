@@ -27,37 +27,25 @@ Next, the person looks for new friends to make. It looks in their positive posts
 
 In the end, the node moves to their liked posts, info links, and friends. How fast it moves is based on the `stepDistance`.
 
-
-
-
-# possible delete 
+## Explanation on how the data is stored
 
 The paramters of the `step()` are nodes and links:
 The nodes map consists of persons and posts and the links map contain all edges. The difference between persons and posts is the type, but also other data is stored in that node. 
 
-Person, post and link nodes look like this: 
+Person, post and link nodes that are stored in `nodes` and `links` in the `app.js` look like this: 
 ```
 map: 
     key() = // id of the node 
     values() = // whole node
 ```
 
-In a person node you can find other maps like friends, items and infolinks where the same principal is used but the `values()` look a little different. 
-
+In a person node you can find other maps like friends, items and infoLinks where the same principal is used but the `values()` look a little different. 
 ```
-friends and readers map: 
+friends, readers and items and infoLinks maps look like this: 
     key() = // id of the node 
     values() = {
             person: // the whole node, 
-            score: // the score of the  friendship 
-        }
-```
-```
-items map: 
-    key() = // id of the node 
-    values() = {
-            post: // the whole post, 
-            score: // the score of the  friendship 
+            score: // the score of the relationship or if they liked a post or not
         }
 ```
 
