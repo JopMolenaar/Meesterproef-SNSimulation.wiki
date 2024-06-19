@@ -8,7 +8,7 @@ The `Person` class represents a person node in the network. It extends the `Node
 
 ## Variables
 
-You change the variables. The function of these variables is to change the behavior of the persons.
+The function of these variables is to change the behavior of the persons (nodes).
 ```js
     acceptanceDisctance = 300;
     defaultScore = 1;
