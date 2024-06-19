@@ -18,3 +18,5 @@
   - **Parameters:** None
 
     **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/WebData.js#L30)**
+
+## Web Data API (battery and time)
