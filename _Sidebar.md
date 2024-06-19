@@ -8,10 +8,9 @@
     * [Simulation](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Simulation)
     * 🔵 [Node](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%94%B5-Node)
     * 🙋 [Person](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/person)
-    * 🙋 [Post](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/post)
+    * 📰 [Post](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/post)
     * 〰️ [Edge](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%E3%80%B0%EF%B8%8F-Edge)
     * ↖️ [Cursor](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%E2%86%96%EF%B8%8F-Cursor)
-
     * 💽 [userData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%92%BD-UserData-(API))
     * 📊 [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%8A-WebData)
     * 📂 [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%82-Import-&-Export-(FileHandler))
