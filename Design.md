@@ -1,5 +1,3 @@
-# Our Design
-
 ![Screenshot 2024-06-19 at 14-37-53 FB Model Configuration](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/63359320-e6bc-49c7-9ea8-fb75706c096a)
 
 
