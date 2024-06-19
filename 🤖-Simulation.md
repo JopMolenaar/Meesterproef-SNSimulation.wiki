@@ -1,4 +1,6 @@
-## Step function (Person class)
+File: Meesterproef-SNSimulation/js/Person.js
+
+## Step function
 
 The person class has a couple of functions where this.step is one of them. `node.step()` fires a couple of functions to simulate like they have their own behavior. 
 
