@@ -5,3 +5,4 @@ For the next group who wants continue working on our project, we have some recom
 - Prevent the nodes from overlapping (for clarity in the graph)
 - See the most popular post
 - If you hover over a person/post in the phone -> Highlight this item in the graph
+- Drag nodes
