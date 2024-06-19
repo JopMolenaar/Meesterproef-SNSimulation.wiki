@@ -1,17 +1,23 @@
+# Edge
+
 **File:** `Meesterproef-SNSimulation/js/Edge.js`
+
+## Description
+
+The `Edge` class represents a connection (link) between two nodes in the network. It manages the visual representation and positioning of the link based on the coordinates of the nodes it connects.
 
 ## Methods
 
-- `drawLink(startPoint, endPoint)`: Draws a line connecting two points, representing a link between two nodes in the network.
+- `constructor(from, to, type)`: Initializes a new instance of the `Edge` class and draws the link.
   - **Parameters:**
-    - `startPoint` (Object): The starting point of the link.
-    - `endPoint` (Object): The ending point of the link.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L10)**
+    - `from` (Node): The starting node of the link.
+    - `to` (Node): The ending node of the link.
+    - `type` (string): The type of the link (e.g., "friend-link", "item-link").
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L1)**
 
-- `calcAngle(pointA, pointB)`: Calculates the angle between two points. This helps in determining the direction of the link.
-  - **Parameters:**
-    - `pointA` (Object): The first point.
-    - `pointB` (Object): The second point.
-  - **Description:** Uses `Math.atan2` to calculate the angle in radians between the positive x-axis and the line formed by `pointA` and `pointB`.
-  - **Returns:** number - The angle in radians.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L25)**
+- `drawLink()`: Draws the link between the two nodes, creating a DOM element and positioning it based on the nodes' coordinates.
+  - **Returns:** HTMLElement - The created link element.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L7)**
+
+- `calcAngle()`: Calculates the angle and length of the link based on the coordinates of the nodes it connects, and updates the link's visual representation accordingly.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L20)**
