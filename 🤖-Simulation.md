@@ -37,7 +37,7 @@ map:
 
 In a person node you can find other maps like friends, items and infoLinks. And in a post node you can find the map readers for example. In both nodes, the same principal is used but the `values()` look a little different. 
 ```
-friends, readers and items and infoLinks maps look like this: 
+map: 
     key() = // id of the node 
     values() = {
             person: // the whole node, 
