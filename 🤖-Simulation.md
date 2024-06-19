@@ -28,14 +28,14 @@ In the end, the node moves to their liked posts, info links, and friends. How fa
 The paramters of the `step()` are nodes and links:
 The nodes map consists of persons and posts and the links map contain all edges. The difference between persons and posts is the type, but also other data is stored in that node. 
 
-Person, post and link nodes that are stored in `nodes` and `links` in the `app.js` look like this: 
+Person and post nodes are stored in `nodes` and link nodes are stored in `links` in the `app.js`, and look like this: 
 ```
 map: 
     key() = // id of the node 
     values() = // whole node
 ```
 
-In a person node you can find other maps like friends, items and infoLinks. And in a post node you can find the map readers for example. In both nodes, the same principal is used but the `values()` look a little different. 
+In a person node you can find other maps like `friends`, `items` and `infoLinks`. And in a post node you can find the map `readers` for example. In both nodes, the same principal is used but the `values()` look a little different. 
 ```
 map: 
     key() = // id of the node 
