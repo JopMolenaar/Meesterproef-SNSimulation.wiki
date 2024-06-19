@@ -21,24 +21,21 @@ The `Onboarding` class handles the onboarding process for new users. It displays
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L11)**
 
 - **skipOnboarding click**: Closes the first onboarding dialog, sets the onboarding completion flag in local storage, and skips the onboarding process.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L13)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L16)**
 
 - **next2 click**: Closes the second onboarding dialog, hides it, and shows the third dialog.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L18)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L22)**
 
 - **skipOnboarding2 click**: Closes the second onboarding dialog, sets the onboarding completion flag in local storage, hides it, and skips the onboarding process.
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L25)**
 
 - **next3 click**: Closes the third onboarding dialog and sets the onboarding completion flag in local storage.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L32)**
-
-- **helpButton click**: Shows the third onboarding dialog when the help button is clicked.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L38)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L29)**
 
 - **next3Button click**: Closes the third onboarding dialog when the next3 button is clicked.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L43)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L36)**
 
 ### Local Storage
 
 - **onboardingComplete**: A flag stored in local storage to indicate whether the onboarding process has been completed. If this flag is not set or is false, the onboarding process will be shown to the user.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L3)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L5)**
