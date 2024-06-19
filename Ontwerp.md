@@ -1,6 +1,6 @@
 # Our Design
 
-<img width="1200" alt="image" src="https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/0098bfcb-03ac-4a96-a496-98f60dca2a43">
+![Screenshot 2024-06-19 at 14-37-53 FB Model Configuration](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/62010539/63359320-e6bc-49c7-9ea8-fb75706c096a)
 
 
 1. **Central Node Representation**:
