@@ -1,63 +1,35 @@
 **File:** `Meesterproef-SNSimulation/js/UserData.js`
 
+## Description
+
+The `UserData` class handles fetching and managing user data and post data. It pre-fetches data from APIs and provides methods to retrieve user and post data as needed. The class retrieves both fake and real data from APIs.
+
 ## Methods
 
-- `fetchUserData(url)`: Retrieves user data from a specified URL.
+- `constructor()`: Initializes a new instance of the `UserData` class, pre-fetching user and post data.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L1)**
+
+- `fetchUserData(count)`: Fetches random user data from an API.
   - **Parameters:**
-    - `url` (string): The URL from which to fetch user data.
-  - **Returns:** Promise<Object> - The fetched user data.
+    - `count` (number): The number of users to fetch.
+  - **Returns:** Promise - Resolves when the data has been fetched and processed.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L7)**
 
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L10)**
-
-- `get(key)`: Gets a specific piece of user data by key.
+- `get(count)`: Retrieves a specified number of pre-fetched users. If insufficient data is available, it fetches more.
   - **Parameters:**
-    - `key` (string): The key to look up in the user data.
-  - **Returns:** any - The value associated with the key.
+    - `count` (number): The number of users to retrieve.
+  - **Returns:** Array - An array of user data objects.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L17)**
 
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L20)**
-
-- `getPosts(userId)`: Fetches posts made by a specific user.
+- `getPosts(count)`: Retrieves a specified number of random posts from the pre-fetched post data.
   - **Parameters:**
-    - `userId` (string): The ID of the user whose posts to fetch.
-  - **Returns:** Promise<Array> - An array of posts.
+    - `count` (number): The number of posts to retrieve.
+  - **Returns:** Array - An array of post data objects.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L29)**
 
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L30)**
-
-- `fetchPostData(postId)`: Retrieves detailed information about a specific post.
-  - **Parameters:**
-    - `postId` (string): The ID of the post to fetch.
-  - **Returns:** Promise<Object> - The detailed post data.
-
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L40)**
-
-- `fetchRealPostData(postId)`: Fetches real-time data for a specific post.
-  - **Parameters:**
-    - `postId` (string): The ID of the post to fetch real-time data for.
-  - **Returns:** Promise<Object> - The real-time post data.
-
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L50)**
-
-- `xmlToJson(xml)`: Converts XML data to JSON format for easier manipulation.
-  - **Parameters:**
-    - `xml` (string): The XML data to convert.
-  - **Returns:** Object - The converted JSON object.
-
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L60)**
-
-- `filter(criteria)`: Filters the user data according to specified criteria.
-  - **Parameters:**
-    - `criteria` (Object): The criteria to filter the data.
-  - **Returns:** Array - The filtered user data.
-
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L70)**
-
-- `reduce(callback, initialValue)`: Reduces the user data to a single value based on a reduction function.
-  - **Parameters:**
-    - `callback` (Function): The function to apply for reduction.
-    - `initialValue` (any): The initial value for the reduction.
-  - **Returns:** any - The reduced value.
-
-    **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L80)**
+- `fetchRealPostData()`: Fetches real post data from an RSS feed, converting the XML data to JSON format.
+  - **Returns:** Promise - Resolves when the data has been fetched and processed.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/UserData.js#L37)**
 
 # Fetch User Data from API
 
