@@ -1,4 +1,4 @@
-File: Meesterproef-SNSimulation/js/Person.js
+File: `Meesterproef-SNSimulation/js/Person.js`
 
 ## Step function
 
