@@ -1,28 +1,40 @@
 **File:** `Meesterproef-SNSimulation/js/Node.js`
 
+## Description
+
+The `Node` class represents a node in the network. It serves as a base class for other types of nodes, such as `Person` and `Post`. The `Node` class includes methods for drawing the node, handling links, and managing interactions.
+
 ## Methods
 
-- `draw(context)`: Draws the node on the screen.
+- `constructor(id, label, x, y, radius)`: Initializes a new instance of the `Node` class.
   - **Parameters:**
-    - `context` (CanvasRenderingContext2D): The canvas context used for drawing.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L10)**
+    - `id` (number): The unique identifier for the node.
+    - `label` (string): The label for the node (e.g., "Person", "Social Media Post").
+    - `x` (number): The x-coordinate of the node.
+    - `y` (number): The y-coordinate of the node.
+    - `radius` (number): The radius of the node.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L1)**
 
-- `switch(state)`: Changes the state of the node (e.g., active to inactive).
-  - **Parameters:**
-    - `state` (string): The new state to set for the node.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L20)**
+- `draw()`: Draws the node on the canvas, creating a DOM element and positioning it based on the node's coordinates.
+  - **Returns:** HTMLElement - The created node element.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L11)**
 
-- `linkHandler(node)`: Connects this node to another node.
+- `linkHandler(node, links, filteredEdges)`: Handles link actions based on the type of node. Calls either `friendsHandler` or `itemHandler`.
   - **Parameters:**
-    - `node` (Node): The node to link to.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L30)**
+    - `node` (Node): The node to link with.
+    - `links` (Map): The map of links in the network.
+    - `filteredEdges` (Array): The list of filtered edges.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L34)**
 
-- `friendsHandler(friendNode)`: Manages the list of friends for this node, adding or removing connections.
+- `friendsHandler(node, links)`: Handles friend actions, adding or removing friends.
   - **Parameters:**
-    - `friendNode` (Node): The friend node to manage.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L40)**
+    - `node` (Node): The node to handle as a friend.
+    - `links` (Map): The map of links in the network.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L43)**
 
-- `itemHandler(item)`: Manages items related to the node.
+- `itemHandler(node, links, filteredEdges)`: Handles item actions, adding or removing item links.
   - **Parameters:**
-    - `item` (Object): The item to handle.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L50)**
+    - `node` (Node): The node to handle as an item.
+    - `links` (Map): The map of links in the network.
+    - `filteredEdges` (Array): The list of filtered edges.
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Node.js#L51)**
