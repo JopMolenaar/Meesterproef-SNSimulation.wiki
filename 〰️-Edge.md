@@ -20,4 +20,4 @@ The `Edge` class represents a connection (link) between two nodes in the network
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L7)**
 
 - `calcAngle()`: Calculates the angle and length of the link based on the coordinates of the nodes it connects, and updates the link's visual representation accordingly.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Edge.js#L20)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/965068523ec6c13bbff9ab3d957073ca2c77ba70/js/Edge.js#L25-L36)**
