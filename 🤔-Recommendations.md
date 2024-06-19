@@ -13,4 +13,6 @@ For the next group who wants continue working on our project, we have some recom
 - Onboarding for the phone
 - Onboarding for the toolbar and legend
 
+**Example:**
+
 ![image](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/112714380/64429bc8-3c0d-4b0b-8fad-700b01ad21f0)
