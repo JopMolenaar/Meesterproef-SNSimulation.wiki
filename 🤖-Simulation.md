@@ -35,7 +35,7 @@ map:
     values() = // whole node
 ```
 
-In a person node you can find other maps like friends, items and infoLinks where the same principal is used but the `values()` look a little different. 
+In a person node you can find other maps like friends, items and infoLinks. And in a post node you can find the map readers for example. In both, the same principal is used but the `values()` look a little different. 
 ```
 friends, readers and items and infoLinks maps look like this: 
     key() = // id of the node 
