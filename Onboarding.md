@@ -18,7 +18,7 @@ The `Onboarding` class handles the onboarding process for new users. It displays
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L3)**
 
 - **next1 click**: Closes the first onboarding dialog and shows the second dialog.
-  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L8)**
+  - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L11)**
 
 - **skipOnboarding click**: Closes the first onboarding dialog, sets the onboarding completion flag in local storage, and skips the onboarding process.
   - **[View Code](https://github.com/JopMolenaar/Meesterproef-SNSimulation/blob/main/js/Onboarding.js#L13)**
