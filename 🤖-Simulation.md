@@ -1,10 +1,6 @@
 ## Step function (Person class)
 
-The person class had a couple of functions where this.step is one of them. this.step() or node.step() when the node is a person, fires a couple of functions to simulate like they have their own behavior. 
-
-Each time you click on the step button on the website, every person reads a post, possibly forward a post they liked to their friends, maybe add friends through a post they liked, and the readers of that post also liked. And in the end they all move to their liked posts. 
-
-### More in depth
+The person class has a couple of functions where this.step is one of them. `node.step()` fires a couple of functions to simulate like they have their own behavior. 
 
 The functions that the `step()` fires will be explained a little bit more right here. 
 
