@@ -15,6 +15,6 @@
     * 📊 [WebData](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%8A-WebData)
     * 📂 [Import & Export (FileHandler)](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%93%82-Import-&-Export-(FileHandler))
     * [Onboarding](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Onboarding)
-* ## 💁 [Aanbevelingen](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/Aanbevelingen)
+* ## 🤔 [Recommendations](https://github.com/JopMolenaar/Meesterproef-SNSimulation/wiki/%F0%9F%A4%94-Recommendations)
 
 
