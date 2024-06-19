@@ -2,9 +2,6 @@
 
 Our project's documentation is comprehensively covered in the wiki section of this GitHub repository. Here, you'll find detailed information about various aspects of the project, including:
 
-## Project Overview
-An introduction to the project's goals, scope, and significance.
-
 ## Design Choices
 In-depth explanations of the design decisions we made, including architecture, frameworks, and tools used.
 
