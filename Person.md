@@ -6,6 +6,19 @@
 
 The `Person` class represents a person node in the network. It extends the `Node` class and includes additional properties and methods specific to a person, such as managing friends, items, info links, and social interactions.
 
+## Variables
+
+You change the variables. The function of these variables is to change the behavior of the persons.
+```js
+    acceptanceDisctance = 300;
+    defaultScore = 1;
+    stepDistance = 5;
+    addInfoLinkThreshold = 3;
+    removeFriendLinkThreshold = -2;
+    removeInfoLinkThreshold = -5;
+    defaultRelationshipScore = 1;
+```
+
 ## Methods
 
 - `readSocialMediaPost(nodes, links)`: Chooses a random social media post to read, calculates a score for it, and adds it to the person's items.
