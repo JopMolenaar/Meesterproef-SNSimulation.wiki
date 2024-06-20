@@ -16,14 +16,11 @@ For the next group who wants continue working on our project, we have some recom
 
 ## Onboarding
 - Onboarding for the phone
-- Onboarding for the toolbar and legend
-
-## Possible ideas for the future
-- Base the posts that you see in the phone on the distance of the post and the person.  
+- Onboarding for the toolbar and legend 
 
 **Example:**
 
 ![image](https://github.com/JopMolenaar/Meesterproef-SNSimulation/assets/112714380/64429bc8-3c0d-4b0b-8fad-700b01ad21f0)
 
-
-
+## Possible problems
+- Base the posts that you see in the phone on the distance of the post and the person. Placing links directly in the graph should be the super power of the user, and the phone should be a tool to give the user insight on what is above the social network. Persons like a post based on the distance between the post and the person. But when you open the mobile, you can see all the posts. The mobile it there to give the user a idea of how a social network works. Therefor the person that opens the mobile should not see all the posts because this is not like in the real world where the algorithm decides which post you see. 
